@@ -1,0 +1,1 @@
+Code for a quantum key distribution (QKD) demonstration I developed at Naval Air Systems Command. It includes a Python simulation of the BB84 protocol, with and without an eavesdropper, and the Arduino code that automates a physical version using motorized rotation stages and light sensors.
